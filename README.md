@@ -15,8 +15,8 @@ Use it for listing monitoring, price benchmarks, stock sourcing or market analyt
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [FINN Torget Ad API](#finn-torget-ad-api) | `/v2/finn/ad` | 1 | One FINN Torget classified. query is the full ad URL from a search result. |
-| [FINN Torget Search API](#finn-torget-search-api) | `/v2/finn/search` | 2 | FINN Torget classifieds search. query is a keyword such as sykkel, or a results URL. page starts at 1. FINN Torget only, the marketplace of private ads at `/recommerce/forsale`. FINN Bil, jobs, and real estate are not searched. |
+| [FINN Torget Ad API](#finn-torget-ad-api) | `/v2/finn/ad` | 100 | One FINN Torget classified. query is the full ad URL from a search result. |
+| [FINN Torget Search API](#finn-torget-search-api) | `/v2/finn/search` | 200 | FINN Torget classifieds search. query is a keyword such as sykkel, or a results URL. page starts at 1. FINN Torget only, the marketplace of private ads at `/recommerce/forsale`. FINN Bil, jobs, and real estate are not searched. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 One FINN Torget classified. query is the full ad URL from a search result.
 
-`GET | POST https://api.piloterr.com/v2/finn/ad` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/finn/ad` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -156,7 +156,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 FINN Torget classifieds search. query is a keyword such as sykkel, or a results URL. page starts at 1. FINN Torget only, the marketplace of private ads at `/recommerce/forsale`. FINN Bil, jobs, and real estate are not searched.
 
-`GET | POST https://api.piloterr.com/v2/finn/search` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/finn/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -326,7 +326,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/finn/ad` **1**, `/v2/finn/search` **2**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/finn/ad` **100**, `/v2/finn/search` **200**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the FINN Torget API return?
 
