@@ -9,14 +9,14 @@
 The **Piloterr FINN Torget Scraper API** lets you extract public data from FINN Torget as **clean, structured JSON** — no proxies, headless browsers or HTML parsing to maintain. Endpoints available in production:
 
 - **FINN Torget Ad API** — One FINN Torget classified.
-- **FINN Torget Search API** — FINN Torget classifieds search.
+- **FINN Torget Search API** — Search FINN Torget, the FINN marketplace for private ads, by keyword or results URL with paging.
 
 Use it for listing monitoring, price benchmarks, stock sourcing or market analytics on second-hand and vehicle marketplaces.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
 | [FINN Torget Ad API](#finn-torget-ad-api) | `/v2/finn/ad` | 100 | One FINN Torget classified. query is the full ad URL from a search result. |
-| [FINN Torget Search API](#finn-torget-search-api) | `/v2/finn/search` | 200 | FINN Torget classifieds search. query is a keyword such as sykkel, or a results URL. page starts at 1. FINN Torget only, the marketplace of private ads at `/recommerce/forsale`. FINN Bil, jobs, and real estate are not searched. |
+| [FINN Torget Search API](#finn-torget-search-api) | `/v2/finn/search` | 200 | Search FINN Torget, the FINN marketplace for private ads, by keyword or results URL with paging. FINN Bil, jobs and real estate are not searched. |
 
 ## Table of contents
 
@@ -154,7 +154,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 ## FINN Torget Search API
 
-FINN Torget classifieds search. query is a keyword such as sykkel, or a results URL. page starts at 1. FINN Torget only, the marketplace of private ads at `/recommerce/forsale`. FINN Bil, jobs, and real estate are not searched.
+Search FINN Torget, the FINN marketplace for private ads, by keyword or results URL with paging. FINN Bil, jobs and real estate are not searched.
 
 `GET | POST https://api.piloterr.com/v2/finn/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -362,12 +362,12 @@ Use Piloterr from your own language with a typed client:
 
 ## Related scrapers
 
+- [Autoplius Scraper API](https://github.com/piloterr/autoplius-scraper)
 - [AutoScout24 Scraper API](https://github.com/piloterr/autoscout24-scraper)
+- [Autotalli Scraper API](https://github.com/piloterr/autotalli-scraper)
 - [Autotrader Scraper API](https://github.com/piloterr/autotrader-scraper)
-- [Bland Scraper API](https://github.com/piloterr/bland-scraper)
-- [Blocket Scraper API](https://github.com/piloterr/blocket-scraper)
-- [Copart Scraper API](https://github.com/piloterr/copart-scraper)
-- [Craigslist Scraper API](https://github.com/piloterr/craigslist-scraper)
+- [Autovit Scraper API](https://github.com/piloterr/autovit-scraper)
+- [Bazoš Scraper API](https://github.com/piloterr/bazos-scraper)
 - [All Piloterr scrapers on GitHub](https://github.com/piloterr)
 
 ## Support
